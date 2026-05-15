@@ -12,9 +12,9 @@ int main() {
 
     while(true) {
 
-        cout << "\n=============================\n";
+        cout << "\n==\n";
         cout << " SMARTBANK CONSOLE SUITE\n";
-        cout << "=============================\n";
+        cout << "=====\n";
 
         cout << "1. Create Account\n";
         cout << "2. Deposit Money\n";
